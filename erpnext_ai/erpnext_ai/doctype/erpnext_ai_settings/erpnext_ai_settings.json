@@ -1,0 +1,71 @@
+{
+ "actions": [],
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": ["api_key", "model", "max_tokens", "section_break_1", "enable_chat", "enable_analytics", "enable_search"],
+ "fields": [
+  {
+   "fieldname": "api_key",
+   "fieldtype": "Password",
+   "label": "Groq API Key",
+   "reqd": 0,
+   "description": "Get your free API key from https://console.groq.com"
+  },
+  {
+   "fieldname": "model",
+   "fieldtype": "Select",
+   "label": "AI Model",
+   "options": "llama-3.3-70b-versatile\nllama-3.1-8b-instant\nmixtal-8x7b-32768",
+   "default": "llama-3.3-70b-versatile"
+  },
+  {
+   "fieldname": "max_tokens",
+   "fieldtype": "Int",
+   "label": "Max Response Tokens",
+   "default": "1000"
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "Feature Toggles"
+  },
+  {
+   "fieldname": "enable_chat",
+   "fieldtype": "Check",
+   "label": "Enable AI Chat Assistant",
+   "default": "1"
+  },
+  {
+   "fieldname": "enable_analytics",
+   "fieldtype": "Check",
+   "label": "Enable Data Analytics and Insights",
+   "default": "1"
+  },
+  {
+   "fieldname": "enable_search",
+   "fieldtype": "Check",
+   "label": "Enable AI-Powered Search",
+   "default": "1"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ERPNext AI",
+ "name": "ERPNext AI Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}
